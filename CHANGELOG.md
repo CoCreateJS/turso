@@ -1,3 +1,19 @@
+# [3.0.0](https://github.com/CoCreateJS/turso/compare/v2.0.2...v3.0.0) (2026-12-04)
+
+
+* feat!: use camelCase identity fields ([c394c95](https://github.com/CoCreateJS/turso/commit/c394c9548b891daa6b5e7206b34eee7294f5a3ae))
+
+
+### Bug Fixes
+
+* standardize execute database payloads ([6a73931](https://github.com/CoCreateJS/turso/commit/6a739311439378fb235b8b3fa491f3cd52e124eb))
+* update server dependencies and database behavior ([c2e76c4](https://github.com/CoCreateJS/turso/commit/c2e76c48c145bab4f1b26cdd7db043bd4045967d))
+
+
+### BREAKING CHANGES
+
+* Replace organization_id and user_id contracts with organizationId and userId.
+
 ## [2.0.2](https://github.com/CoCreateJS/turso/compare/v2.0.1...v2.0.2) (2026-11-07)
 
 
