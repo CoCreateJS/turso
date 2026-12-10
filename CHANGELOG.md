@@ -1,3 +1,10 @@
+## [3.0.1](https://github.com/CoCreateJS/turso/compare/v3.0.0...v3.0.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* update dependencies and release automation ([777607a](https://github.com/CoCreateJS/turso/commit/777607a20904830ff511ca2db8fb6b0ccc58fbd9))
+
 # [3.0.0](https://github.com/CoCreateJS/turso/compare/v2.0.2...v3.0.0) (2026-12-04)
 
 
